@@ -82,7 +82,7 @@ public class MainActivity extends AppCompatActivity {
 
                     case "/":
                         if(num2==0){
-                            Toast.makeText(this,"No se puede dividir por cero", Toast.LENGTH_LONG).show();
+                            Toast.makeText(this,"Error: No se puede dividir por cero", Toast.LENGTH_LONG).show();
                             return;
                         }
                         resultado = num1 / num2;
