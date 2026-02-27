@@ -18,7 +18,7 @@ public class MainActivity extends AppCompatActivity {
 
     TextView tvResultado;
 
-    Button btnSumar, btnRestar, btnMultiplicar, btnDividir, btnLimpiar;
+    Button btnSumar, btnRestar, btnMultiplicar, btnDividir, btnLimpiar, btnTest;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -35,6 +35,7 @@ public class MainActivity extends AppCompatActivity {
         btnMultiplicar = findViewById(R.id.btnMultiply);
         btnDividir = findViewById(R.id.btnDivide);
         btnLimpiar = findViewById(R.id.btnClear);
+        btnTest = findViewById(R.id.btnTest);
 
         //Listeners para los botones
         btnSumar.setOnClickListener(v -> operar("+"));
@@ -42,6 +43,7 @@ public class MainActivity extends AppCompatActivity {
         btnMultiplicar.setOnClickListener(v -> operar("*"));
         btnDividir.setOnClickListener(v -> operar("/"));
         btnLimpiar.setOnClickListener(v -> limpiar());
+        btnTest.setOnClickListener(v -> test());
 
     }
 
@@ -100,6 +102,11 @@ public class MainActivity extends AppCompatActivity {
         etNumero2.setText("");
         tvResultado.setText("");
         etNumero1.requestFocus();
+    }
+
+    //Método para test
+    private void test(){
+        Toast.makeText(this, "Probando nueva funcionalidad", Toast.LENGTH_LONG).show();
     }
 
 }
